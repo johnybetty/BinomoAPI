@@ -1,0 +1,24 @@
+# EX4 Disassembler Requirements
+# No external dependencies required - uses only Python standard library
+
+# Optional dependencies for enhanced functionality:
+
+# For hex viewing and binary analysis
+# hexdump>=3.3
+
+# For advanced pattern matching
+# regex>=2024.9.11
+
+# For GUI interface (future enhancement)
+# tkinter (usually included with Python)
+
+# For web interface (future enhancement)
+# flask>=3.0.0
+# fastapi>=0.111.0
+
+# For visualization (future enhancement)
+# matplotlib>=3.9.0
+# networkx>=3.3
+
+# Python version requirement
+# python>=3.7

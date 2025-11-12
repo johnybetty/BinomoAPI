@@ -1,0 +1,76 @@
+================================================================================
+EX4 FILE ANALYSIS REPORT
+================================================================================
+
+FILE INFORMATION:
+--------------------------------------------------------------------------------
+path                : /vercel/sandbox/sample_expert.ex4
+size                : 1355
+analysis_time       : 2025-11-12T12:59:40.437692
+
+HEADER INFORMATION:
+--------------------------------------------------------------------------------
+signature           : 0x5845
+version             : 1090
+copyright           : Copyright 2024 Sample EA
+name                : SampleExpertAdvisor
+build               : 1234
+compile_time        : 2025-11-12T12:59:40
+flags               : 0x1
+
+STATISTICS:
+--------------------------------------------------------------------------------
+total_strings       : 23
+total_functions     : 6
+
+IDENTIFIED FUNCTIONS:
+--------------------------------------------------------------------------------
+Function: OnInit
+  Offset: 0x92
+  Size: 0
+
+Function: OnTick
+  Offset: 0xa3
+  Size: 0
+
+Function: OrderSend
+  Offset: 0xb4
+  Size: 0
+
+Function: OrderClose
+  Offset: 0xc8
+  Size: 0
+
+Function: Print
+  Offset: 0xdd
+  Size: 0
+
+Function: Alert
+  Offset: 0xed
+  Size: 0
+
+EXTRACTED STRINGS (First 50):
+--------------------------------------------------------------------------------
+[0x6] Copyright 2024 Sample EA
+[0x46] SampleExpertAdvisor
+[0x92] OnInit
+[0xa3] OnTick
+[0xb4] OrderSend
+[0xc8] OrderClose
+[0xdd] Print
+[0xed] Alert
+[0xfd] EA initialized successfully
+[0x123] Error opening order
+[0x141] EURUSD
+[0x152] GBPUSD
+[0x171] *W] 
+[0x1b9] YIY"
+[0x21f] e{i)
+[0x309] 'upX
+[0x322] LbS]
+[0x34f] urcp
+[0x393] lI7o
+[0x40c] ]#(.
+[0x459] \9<*
+[0x49c] Q'@3
+[0x502] sBRN

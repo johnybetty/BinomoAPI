@@ -1,0 +1,181 @@
+{
+  "file_info": {
+    "path": "/vercel/sandbox/sample_expert.ex4",
+    "size": 1355,
+    "analysis_time": "2025-11-12T12:59:40.437453"
+  },
+  "header": {
+    "signature": "0x5845",
+    "version": 1090,
+    "copyright": "Copyright 2024 Sample EA",
+    "name": "SampleExpertAdvisor",
+    "build": 1234,
+    "compile_time": "2025-11-12T12:59:40",
+    "flags": "0x1"
+  },
+  "statistics": {
+    "total_strings": 23,
+    "total_functions": 6
+  },
+  "strings": [
+    {
+      "offset": "0x6",
+      "value": "Copyright 2024 Sample EA",
+      "length": 24
+    },
+    {
+      "offset": "0x46",
+      "value": "SampleExpertAdvisor",
+      "length": 19
+    },
+    {
+      "offset": "0x92",
+      "value": "OnInit",
+      "length": 6
+    },
+    {
+      "offset": "0xa3",
+      "value": "OnTick",
+      "length": 6
+    },
+    {
+      "offset": "0xb4",
+      "value": "OrderSend",
+      "length": 9
+    },
+    {
+      "offset": "0xc8",
+      "value": "OrderClose",
+      "length": 10
+    },
+    {
+      "offset": "0xdd",
+      "value": "Print",
+      "length": 5
+    },
+    {
+      "offset": "0xed",
+      "value": "Alert",
+      "length": 5
+    },
+    {
+      "offset": "0xfd",
+      "value": "EA initialized successfully",
+      "length": 27
+    },
+    {
+      "offset": "0x123",
+      "value": "Error opening order",
+      "length": 19
+    },
+    {
+      "offset": "0x141",
+      "value": "EURUSD",
+      "length": 6
+    },
+    {
+      "offset": "0x152",
+      "value": "GBPUSD",
+      "length": 6
+    },
+    {
+      "offset": "0x171",
+      "value": "*W] ",
+      "length": 4
+    },
+    {
+      "offset": "0x1b9",
+      "value": "YIY\"",
+      "length": 4
+    },
+    {
+      "offset": "0x21f",
+      "value": "e{i)",
+      "length": 4
+    },
+    {
+      "offset": "0x309",
+      "value": "'upX",
+      "length": 4
+    },
+    {
+      "offset": "0x322",
+      "value": "LbS]",
+      "length": 4
+    },
+    {
+      "offset": "0x34f",
+      "value": "urcp",
+      "length": 4
+    },
+    {
+      "offset": "0x393",
+      "value": "lI7o",
+      "length": 4
+    },
+    {
+      "offset": "0x40c",
+      "value": "]#(.",
+      "length": 4
+    },
+    {
+      "offset": "0x459",
+      "value": "\\9<*",
+      "length": 4
+    },
+    {
+      "offset": "0x49c",
+      "value": "Q'@3",
+      "length": 4
+    },
+    {
+      "offset": "0x502",
+      "value": "sBRN",
+      "length": 4
+    }
+  ],
+  "functions": [
+    {
+      "name": "OnInit",
+      "offset": "0x92",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    },
+    {
+      "name": "OnTick",
+      "offset": "0xa3",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    },
+    {
+      "name": "OrderSend",
+      "offset": "0xb4",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    },
+    {
+      "name": "OrderClose",
+      "offset": "0xc8",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    },
+    {
+      "name": "Print",
+      "offset": "0xdd",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    },
+    {
+      "name": "Alert",
+      "offset": "0xed",
+      "size": 0,
+      "parameters": [],
+      "return_type": "unknown"
+    }
+  ]
+}
